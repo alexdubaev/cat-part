@@ -1,0 +1,9 @@
+# Обложка выпуска
+
+Референсы CatPart: filtry-i-rabochie-zhidkosti-poddelka.webp и hodovaya-chast-kogda-menyat.webp. Использованы белый фон, золотисто-жёлтые и графитовые плоскости, промышленный ракурс.
+
+## Промпт ImageGen
+
+Generate a fresh 16:9 horizontal editorial cover for a Caterpillar diesel maintenance article. Borrow only the editorial graphic language of the attached owned reference illustrations: crisp dark graphite ink contours, convincingly solid technical parts with warm industrial golden yellow and cool gray shaded planes, white background, soft contact shadow, 3/4 workshop product illustration. Subject: a credible diesel primary fuel filter and its neighboring low-pressure hand priming pump installed together on a compact graphite mounting plate. Prominent yellow cylindrical screw-on fuel filter canister under a charcoal machined metal filter head, a smaller polished steel upright cylindrical manual primer with black ribbed plunger knob integrated beside it, short thick dark rubber fuel feed hoses on sensible side connections, fittings and hex bolts. A small off-center unobtrusive glimpse of a single black rubber sealing ring resting on the ground nearby is optional. Industrial heavy equipment, not automotive dealership or consumer. White background fills frame, generous 16:9 crop-safe margins on all sides, especially top and bottom, with the entire central assembly kept inside. Composition medium close-up fills frame, striking contrasting silhouette, no busy outside elements. Clean coherent mechanical structure, no hand, no lettering whatsoever, no logos or product numbers, no diagrams or callout arrows, no border, no gradient background. Do not copy the subject, sectioned two-cartridges, or layout of the reference. No text. Illustrative image, not a component photo.
+
+PNG-исходник находится в частном пакете; для сайта подготовлены WebP 1200×675 и 600×338.
