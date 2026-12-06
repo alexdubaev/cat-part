@@ -1,0 +1,17 @@
+{
+  "slug": "dizel-caterpillar-ne-progrevaetsya-do-rabochey-temperatury",
+  "title": "Дизель Caterpillar не прогревается до рабочей температуры",
+  "excerpt": "Как отличить медленный прогрев на морозе от неисправности датчика или термостата и какие номера сверить перед заказом.",
+  "seo_title": "Почему дизель Caterpillar не прогревается | CatPart",
+  "seo_description": "Дизель Caterpillar не выходит на рабочую температуру. Что записать при прогреве, как проверить показания и когда подбирать термостат и его прокладку.",
+  "image_url": "/assets/img/articles/dizel-caterpillar-ne-progrevaetsya-do-rabochey-temperatury.webp",
+  "image_alt": "Техническая иллюстрация термостата дизельного двигателя, корпуса и плоской прокладки",
+  "canonical": "https://cat-part.ru/stati/dizel-caterpillar-ne-progrevaetsya-do-rabochey-temperatury",
+  "language": "ru",
+  "prepared_on": "2026-12-06",
+  "product_skus": [
+    "4W-4011",
+    "195-7339"
+  ],
+  "compatibility_note": "Номинал 89 °C относится к 4W-4011. Прокладка 195-7339 приведена отдельной каталожной позицией. Подбор обеих деталей требует отдельной сверки по серийному номеру и схеме."
+}

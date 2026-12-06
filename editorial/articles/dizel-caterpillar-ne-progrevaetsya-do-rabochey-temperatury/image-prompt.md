@@ -1,0 +1,9 @@
+# Обложка выпуска
+
+Референсы CatPart: filtry-i-rabochie-zhidkosti-poddelka.webp и hodovaya-chast-kogda-menyat.webp. Иллюстрация обобщает внешний вид регулятора и корпуса без привязки к артикулам.
+
+## Промпт ImageGen
+
+Create an original horizontal 16:9 industrial editorial illustration for an article about a diesel engine running colder than expected and checking its coolant thermostat. Use the two supplied owned CatPart illustrations as style references only. In the center, show a believable traditional metal wax-pellet coolant thermostat in a three-quarter view: clearly recognizable circular seating flange, upright plated steel bridge, a single helical compression spring under the flange and a brass center element. Beside it, place the compact muted-golden yellow cast coolant outlet housing with an open mating flange visible, one short hose neck, and a thin graphite flat flange gasket resting visibly nearer the housing, with bolt holes matching the housing as an illustrative generic assembly. Single focused grouped composition, entirety of each part fully visible, ample white margin especially top and bottom, generous breathing room without huge emptiness, horizonless clean white/light warm-white background, subtle gray contact shadow. Match the crisp graphite contour drawing, shaped graphite-gray and steel-gray surfaces, restrained warm industrial yellow (housing only), faithful technical engineering illustration with 2–3 major tones and very light texture. Use controlled attractive specular marks on steel, no shiny chrome cartoon. No words, numerals, branding, watermark, gauge, text, arrows, colored liquid, hands, person, border, vehicle or background tools. The assembly is illustrative generic, never a particular product photograph.
+
+Сохранены PNG-исходник, WebP 1200×675 и WebP 600×338.
