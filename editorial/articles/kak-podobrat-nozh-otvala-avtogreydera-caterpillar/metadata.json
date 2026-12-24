@@ -1,0 +1,17 @@
+{
+  "slug": "kak-podobrat-nozh-otvala-avtogreydera-caterpillar",
+  "title": "Как подобрать нож отвала автогрейдера Caterpillar",
+  "excerpt": "Как сверить профиль, толщину, высоту и крепёж ножа. Сравнение двух кромок одинаковой длины и список данных для заказа.",
+  "seo_title": "Как подобрать нож отвала автогрейдера Caterpillar | CatPart",
+  "seo_description": "Подбор ножа отвала автогрейдера Caterpillar по PIN, профилю, толщине и крепежу. Чем отличаются кромки 5D-9554 и 7D-1577 одинаковой длины.",
+  "image_url": "/assets/img/articles/kak-podobrat-nozh-otvala-avtogreydera-caterpillar.webp",
+  "image_alt": "Отвал автогрейдера и две изогнутые сменные режущие кромки разной высоты",
+  "canonical": "https://cat-part.ru/stati/kak-podobrat-nozh-otvala-avtogreydera-caterpillar",
+  "language": "ru",
+  "prepared_on": "2026-12-24",
+  "product_skus": [
+    "5D-9554",
+    "7D-1577"
+  ],
+  "compatibility_note": "Два независимых примера для разных конфигураций с одинаковой длиной и числом отверстий, но разными высотой, толщиной и крепежом. Подбор по PIN и фактически установленному отвалу."
+}
