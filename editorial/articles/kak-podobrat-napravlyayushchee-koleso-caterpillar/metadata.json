@@ -1,0 +1,17 @@
+{
+  "slug": "kak-podobrat-napravlyayushchee-koleso-caterpillar",
+  "title": "Как подобрать направляющее колесо гусеницы Caterpillar",
+  "excerpt": "Как отличить диаметр беговой дорожки от диаметра бурта и сверить ленивец по схеме, креплению и PIN машины.",
+  "seo_title": "Как подобрать ленивец гусеницы Caterpillar | CatPart",
+  "seo_description": "Подбор направляющего колеса Caterpillar по PIN и схеме. Чем отличаются диаметр дорожки, диаметр бурта и ширина обода.",
+  "image_url": "/assets/img/articles/kak-podobrat-napravlyayushchee-koleso-caterpillar.webp",
+  "image_alt": "Переднее направляющее колесо гусеницы с беговой дорожкой и центральным буртом",
+  "canonical": "https://cat-part.ru/stati/kak-podobrat-napravlyayushchee-koleso-caterpillar",
+  "language": "ru",
+  "prepared_on": "2026-12-31",
+  "product_skus": [
+    "115-3696",
+    "115-6337"
+  ],
+  "compatibility_note": "Размеры двух групп относятся к указанным артикулам. Для конкретной машины сверяются PIN, номер установленной группы и крепление."
+}
